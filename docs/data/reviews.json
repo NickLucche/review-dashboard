@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-02T02:09:02Z",
+  "generated_at": "2026-12-03T07:05:54Z",
   "repository": "vllm-project/vllm",
   "since": "2025-12-01",
   "reviewers": {
     "NickLucche": {
-      "total_reviews": 891,
-      "unique_prs": 517,
+      "total_reviews": 894,
+      "unique_prs": 519,
       "first_review": "2025-02-18",
-      "last_review": "2026-12-01",
+      "last_review": "2026-12-02",
       "type_breakdown": {
-        "COMMENTED": 570,
-        "CHANGES_REQUESTED": 36,
-        "APPROVED": 283,
+        "COMMENTED": 571,
+        "CHANGES_REQUESTED": 37,
+        "APPROVED": 284,
         "DISMISSED": 2
       },
       "monthly": [
@@ -127,8 +127,8 @@
         },
         {
           "month": "2026-12",
-          "events": 4,
-          "unique_prs": 4
+          "events": 7,
+          "unique_prs": 6
         }
       ],
       "weekly": [
@@ -189,14 +189,14 @@
         },
         {
           "week": "2026-W49",
-          "events": 4,
-          "unique_prs": 4
+          "events": 7,
+          "unique_prs": 6
         }
       ],
       "day_of_week": [
         193,
         183,
-        175,
+        178,
         164,
         156,
         8,
@@ -298,8 +298,8 @@
       ],
       "review_depth": {
         "avg_per_pr": 1.72,
-        "single_review": 322,
-        "two_three_reviews": 153,
+        "single_review": 323,
+        "two_three_reviews": 154,
         "four_plus_reviews": 42
       },
       "daily_timeline": [
@@ -1466,26 +1466,30 @@
         {
           "date": "2026-12-01",
           "count": 4
+        },
+        {
+          "date": "2026-12-02",
+          "count": 3
         }
       ],
       "recent_stats": {
-        "total_reviews": 171,
-        "unique_prs": 135,
+        "total_reviews": 173,
+        "unique_prs": 137,
         "type_breakdown": {
-          "APPROVED": 86,
+          "APPROVED": 87,
           "COMMENTED": 83,
-          "CHANGES_REQUESTED": 2
+          "CHANGES_REQUESTED": 3
         }
       }
     },
     "tjtanaa": {
-      "total_reviews": 1936,
-      "unique_prs": 907,
+      "total_reviews": 1946,
+      "unique_prs": 913,
       "first_review": "2025-06-04",
-      "last_review": "2026-11-30",
+      "last_review": "2026-12-03",
       "type_breakdown": {
-        "COMMENTED": 1190,
-        "APPROVED": 720,
+        "COMMENTED": 1191,
+        "APPROVED": 729,
         "CHANGES_REQUESTED": 20,
         "DISMISSED": 6
       },
@@ -1579,6 +1583,11 @@
           "month": "2026-11",
           "events": 78,
           "unique_prs": 34
+        },
+        {
+          "month": "2026-12",
+          "events": 10,
+          "unique_prs": 8
         }
       ],
       "weekly": [
@@ -1639,15 +1648,15 @@
         },
         {
           "week": "2026-W49",
-          "events": 1,
-          "unique_prs": 1
+          "events": 11,
+          "unique_prs": 9
         }
       ],
       "day_of_week": [
         310,
         352,
-        423,
-        337,
+        430,
+        340,
         273,
         159,
         82
@@ -1748,9 +1757,9 @@
       ],
       "review_depth": {
         "avg_per_pr": 2.13,
-        "single_review": 556,
-        "two_three_reviews": 232,
-        "four_plus_reviews": 119
+        "single_review": 562,
+        "two_three_reviews": 231,
+        "four_plus_reviews": 120
       },
       "daily_timeline": [
         {
@@ -3000,27 +3009,35 @@
         {
           "date": "2026-11-30",
           "count": 1
+        },
+        {
+          "date": "2026-12-02",
+          "count": 7
+        },
+        {
+          "date": "2026-12-03",
+          "count": 3
         }
       ],
       "recent_stats": {
-        "total_reviews": 333,
-        "unique_prs": 180,
+        "total_reviews": 339,
+        "unique_prs": 184,
         "type_breakdown": {
-          "APPROVED": 156,
-          "COMMENTED": 169,
+          "APPROVED": 163,
+          "COMMENTED": 168,
           "CHANGES_REQUESTED": 6,
           "DISMISSED": 2
         }
       }
     },
     "AndreasKaratzas": {
-      "total_reviews": 1669,
-      "unique_prs": 1062,
+      "total_reviews": 1678,
+      "unique_prs": 1070,
       "first_review": "2025-11-19",
-      "last_review": "2026-12-01",
+      "last_review": "2026-12-03",
       "type_breakdown": {
-        "COMMENTED": 971,
-        "APPROVED": 656,
+        "COMMENTED": 972,
+        "APPROVED": 664,
         "CHANGES_REQUESTED": 33,
         "DISMISSED": 9
       },
@@ -3092,8 +3109,8 @@
         },
         {
           "month": "2026-12",
-          "events": 10,
-          "unique_prs": 9
+          "events": 19,
+          "unique_prs": 17
         }
       ],
       "weekly": [
@@ -3154,15 +3171,15 @@
         },
         {
           "week": "2026-W49",
-          "events": 12,
-          "unique_prs": 11
+          "events": 21,
+          "unique_prs": 19
         }
       ],
       "day_of_week": [
         236,
         286,
-        298,
-        309,
+        305,
+        311,
         323,
         123,
         94
@@ -3263,8 +3280,8 @@
       ],
       "review_depth": {
         "avg_per_pr": 1.57,
-        "single_review": 793,
-        "two_three_reviews": 208,
+        "single_review": 800,
+        "two_three_reviews": 209,
         "four_plus_reviews": 61
       },
       "daily_timeline": [
@@ -4455,14 +4472,22 @@
         {
           "date": "2026-12-01",
           "count": 10
+        },
+        {
+          "date": "2026-12-02",
+          "count": 7
+        },
+        {
+          "date": "2026-12-03",
+          "count": 2
         }
       ],
       "recent_stats": {
-        "total_reviews": 592,
-        "unique_prs": 458,
+        "total_reviews": 596,
+        "unique_prs": 463,
         "type_breakdown": {
-          "COMMENTED": 223,
-          "APPROVED": 353,
+          "COMMENTED": 221,
+          "APPROVED": 359,
           "CHANGES_REQUESTED": 11,
           "DISMISSED": 5
         }
@@ -6329,24 +6354,24 @@
         }
       ],
       "recent_stats": {
-        "total_reviews": 468,
-        "unique_prs": 263,
+        "total_reviews": 463,
+        "unique_prs": 262,
         "type_breakdown": {
-          "COMMENTED": 296,
-          "APPROVED": 167,
+          "COMMENTED": 292,
+          "APPROVED": 166,
           "DISMISSED": 1,
           "CHANGES_REQUESTED": 4
         }
       }
     },
     "DarkLight1337": {
-      "total_reviews": 4340,
-      "unique_prs": 2044,
+      "total_reviews": 4366,
+      "unique_prs": 2063,
       "first_review": "2024-09-17",
-      "last_review": "2026-12-01",
+      "last_review": "2026-12-03",
       "type_breakdown": {
-        "COMMENTED": 2641,
-        "APPROVED": 1695,
+        "COMMENTED": 2651,
+        "APPROVED": 1711,
         "CHANGES_REQUESTED": 4
       },
       "monthly": [
@@ -6427,8 +6452,8 @@
         },
         {
           "month": "2026-02",
-          "events": 639,
-          "unique_prs": 271
+          "events": 643,
+          "unique_prs": 273
         },
         {
           "month": "2026-03",
@@ -6442,13 +6467,13 @@
         },
         {
           "month": "2026-05",
-          "events": 227,
-          "unique_prs": 110
+          "events": 228,
+          "unique_prs": 111
         },
         {
           "month": "2026-06",
-          "events": 136,
-          "unique_prs": 77
+          "events": 141,
+          "unique_prs": 82
         },
         {
           "month": "2026-07",
@@ -6477,8 +6502,8 @@
         },
         {
           "month": "2026-12",
-          "events": 12,
-          "unique_prs": 9
+          "events": 28,
+          "unique_prs": 24
         }
       ],
       "weekly": [
@@ -6539,17 +6564,17 @@
         },
         {
           "week": "2026-W49",
-          "events": 25,
-          "unique_prs": 17
+          "events": 41,
+          "unique_prs": 32
         }
       ],
       "day_of_week": [
         714,
         836,
-        749,
-        760,
-        720,
-        400,
+        767,
+        763,
+        723,
+        402,
         161
       ],
       "busiest_days": [
@@ -6590,7 +6615,7 @@
           "count": 36
         },
         {
-          "date": "2026-03-09",
+          "date": "2026-02-25",
           "count": 36
         }
       ],
@@ -6648,9 +6673,9 @@
       ],
       "review_depth": {
         "avg_per_pr": 2.12,
-        "single_review": 1291,
-        "two_three_reviews": 494,
-        "four_plus_reviews": 259
+        "single_review": 1307,
+        "two_three_reviews": 495,
+        "four_plus_reviews": 261
       },
       "daily_timeline": [
         {
@@ -7259,7 +7284,7 @@
         },
         {
           "date": "2026-02-11",
-          "count": 15
+          "count": 16
         },
         {
           "date": "2026-02-12",
@@ -7315,7 +7340,7 @@
         },
         {
           "date": "2026-02-25",
-          "count": 33
+          "count": 36
         },
         {
           "date": "2026-02-26",
@@ -7615,7 +7640,7 @@
         },
         {
           "date": "2026-05-15",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-05-16",
@@ -7703,15 +7728,15 @@
         },
         {
           "date": "2026-06-10",
-          "count": 4
+          "count": 5
         },
         {
           "date": "2026-06-12",
-          "count": 3
+          "count": 5
         },
         {
           "date": "2026-06-13",
-          "count": 8
+          "count": 10
         },
         {
           "date": "2026-06-14",
@@ -8372,26 +8397,34 @@
         {
           "date": "2026-12-01",
           "count": 12
+        },
+        {
+          "date": "2026-12-02",
+          "count": 13
+        },
+        {
+          "date": "2026-12-03",
+          "count": 3
         }
       ],
       "recent_stats": {
-        "total_reviews": 1067,
-        "unique_prs": 618,
+        "total_reviews": 1070,
+        "unique_prs": 624,
         "type_breakdown": {
-          "APPROVED": 551,
-          "COMMENTED": 515,
+          "APPROVED": 555,
+          "COMMENTED": 514,
           "CHANGES_REQUESTED": 1
         }
       }
     },
     "njhill": {
-      "total_reviews": 1841,
-      "unique_prs": 1193,
+      "total_reviews": 1843,
+      "unique_prs": 1194,
       "first_review": "2024-08-01",
-      "last_review": "2026-12-02",
+      "last_review": "2026-12-03",
       "type_breakdown": {
         "APPROVED": 891,
-        "COMMENTED": 888,
+        "COMMENTED": 890,
         "CHANGES_REQUESTED": 62
       },
       "monthly": [
@@ -8507,8 +8540,8 @@
         },
         {
           "month": "2026-12",
-          "events": 9,
-          "unique_prs": 8
+          "events": 11,
+          "unique_prs": 9
         }
       ],
       "weekly": [
@@ -8569,15 +8602,15 @@
         },
         {
           "week": "2026-W49",
-          "events": 12,
-          "unique_prs": 11
+          "events": 14,
+          "unique_prs": 12
         }
       ],
       "day_of_week": [
         267,
         399,
-        308,
-        354,
+        309,
+        355,
         319,
         111,
         83
@@ -8679,7 +8712,7 @@
       "review_depth": {
         "avg_per_pr": 1.54,
         "single_review": 853,
-        "two_three_reviews": 274,
+        "two_three_reviews": 275,
         "four_plus_reviews": 66
       },
       "daily_timeline": [
@@ -10237,27 +10270,31 @@
         },
         {
           "date": "2026-12-02",
+          "count": 2
+        },
+        {
+          "date": "2026-12-03",
           "count": 1
         }
       ],
       "recent_stats": {
-        "total_reviews": 609,
-        "unique_prs": 433,
+        "total_reviews": 604,
+        "unique_prs": 430,
         "type_breakdown": {
-          "COMMENTED": 236,
-          "APPROVED": 348,
+          "COMMENTED": 234,
+          "APPROVED": 345,
           "CHANGES_REQUESTED": 25
         }
       }
     },
     "Isotr0py": {
-      "total_reviews": 1717,
-      "unique_prs": 1250,
+      "total_reviews": 1733,
+      "unique_prs": 1263,
       "first_review": "2025-02-03",
-      "last_review": "2026-12-01",
+      "last_review": "2026-12-02",
       "type_breakdown": {
-        "COMMENTED": 605,
-        "APPROVED": 1096,
+        "COMMENTED": 609,
+        "APPROVED": 1108,
         "CHANGES_REQUESTED": 11,
         "DISMISSED": 5
       },
@@ -10364,8 +10401,8 @@
         },
         {
           "month": "2026-12",
-          "events": 7,
-          "unique_prs": 6
+          "events": 23,
+          "unique_prs": 19
         }
       ],
       "weekly": [
@@ -10426,14 +10463,14 @@
         },
         {
           "week": "2026-W49",
-          "events": 28,
-          "unique_prs": 27
+          "events": 44,
+          "unique_prs": 40
         }
       ],
       "day_of_week": [
         286,
         326,
-        314,
+        330,
         266,
         272,
         156,
@@ -10535,8 +10572,8 @@
       ],
       "review_depth": {
         "avg_per_pr": 1.37,
-        "single_review": 979,
-        "two_three_reviews": 225,
+        "single_review": 990,
+        "two_three_reviews": 227,
         "four_plus_reviews": 46
       },
       "daily_timeline": [
@@ -11975,14 +12012,18 @@
         {
           "date": "2026-12-01",
           "count": 7
+        },
+        {
+          "date": "2026-12-02",
+          "count": 16
         }
       ],
       "recent_stats": {
-        "total_reviews": 646,
-        "unique_prs": 526,
+        "total_reviews": 659,
+        "unique_prs": 536,
         "type_breakdown": {
-          "COMMENTED": 151,
-          "APPROVED": 485,
+          "COMMENTED": 155,
+          "APPROVED": 494,
           "DISMISSED": 4,
           "CHANGES_REQUESTED": 6
         }
@@ -13914,24 +13955,24 @@
         }
       ],
       "recent_stats": {
-        "total_reviews": 323,
-        "unique_prs": 270,
+        "total_reviews": 319,
+        "unique_prs": 266,
         "type_breakdown": {
-          "APPROVED": 239,
-          "COMMENTED": 75,
+          "APPROVED": 237,
+          "COMMENTED": 73,
           "CHANGES_REQUESTED": 8,
           "DISMISSED": 1
         }
       }
     },
     "chaunceyjiang": {
-      "total_reviews": 986,
-      "unique_prs": 563,
+      "total_reviews": 988,
+      "unique_prs": 565,
       "first_review": "2025-06-09",
-      "last_review": "2026-12-01",
+      "last_review": "2026-12-02",
       "type_breakdown": {
-        "COMMENTED": 738,
-        "APPROVED": 248
+        "COMMENTED": 739,
+        "APPROVED": 249
       },
       "monthly": [
         {
@@ -14026,8 +14067,8 @@
         },
         {
           "month": "2026-12",
-          "events": 3,
-          "unique_prs": 3
+          "events": 5,
+          "unique_prs": 5
         }
       ],
       "weekly": [
@@ -14088,14 +14129,14 @@
         },
         {
           "week": "2026-W49",
-          "events": 8,
-          "unique_prs": 5
+          "events": 10,
+          "unique_prs": 7
         }
       ],
       "day_of_week": [
         233,
         169,
-        201,
+        203,
         208,
         132,
         24,
@@ -14197,7 +14238,7 @@
       ],
       "review_depth": {
         "avg_per_pr": 1.75,
-        "single_review": 352,
+        "single_review": 354,
         "two_three_reviews": 166,
         "four_plus_reviews": 45
       },
@@ -15209,25 +15250,29 @@
         {
           "date": "2026-12-01",
           "count": 3
+        },
+        {
+          "date": "2026-12-02",
+          "count": 2
         }
       ],
       "recent_stats": {
-        "total_reviews": 181,
-        "unique_prs": 120,
+        "total_reviews": 182,
+        "unique_prs": 121,
         "type_breakdown": {
           "COMMENTED": 112,
-          "APPROVED": 69
+          "APPROVED": 70
         }
       }
     },
     "hmellor": {
-      "total_reviews": 1821,
-      "unique_prs": 862,
+      "total_reviews": 1825,
+      "unique_prs": 863,
       "first_review": "2025-02-17",
-      "last_review": "2026-12-01",
+      "last_review": "2026-12-02",
       "type_breakdown": {
-        "COMMENTED": 1191,
-        "APPROVED": 463,
+        "COMMENTED": 1194,
+        "APPROVED": 464,
         "DISMISSED": 21,
         "CHANGES_REQUESTED": 146
       },
@@ -15339,8 +15384,8 @@
         },
         {
           "month": "2026-12",
-          "events": 10,
-          "unique_prs": 6
+          "events": 14,
+          "unique_prs": 9
         }
       ],
       "weekly": [
@@ -15401,14 +15446,14 @@
         },
         {
           "week": "2026-W49",
-          "events": 22,
-          "unique_prs": 15
+          "events": 26,
+          "unique_prs": 18
         }
       ],
       "day_of_week": [
         328,
         389,
-        341,
+        345,
         358,
         351,
         35,
@@ -15510,8 +15555,8 @@
       ],
       "review_depth": {
         "avg_per_pr": 2.11,
-        "single_review": 516,
-        "two_three_reviews": 238,
+        "single_review": 514,
+        "two_three_reviews": 241,
         "four_plus_reviews": 108
       },
       "daily_timeline": [
@@ -16738,14 +16783,18 @@
         {
           "date": "2026-12-01",
           "count": 10
+        },
+        {
+          "date": "2026-12-02",
+          "count": 4
         }
       ],
       "recent_stats": {
-        "total_reviews": 452,
-        "unique_prs": 238,
+        "total_reviews": 450,
+        "unique_prs": 235,
         "type_breakdown": {
-          "COMMENTED": 258,
-          "APPROVED": 170,
+          "COMMENTED": 259,
+          "APPROVED": 167,
           "CHANGES_REQUESTED": 20,
           "DISMISSED": 4
         }
@@ -16755,10 +16804,10 @@
   "leaderboard": [
     {
       "user": "DarkLight1337",
-      "total_reviews": 4340,
-      "unique_prs": 2044,
-      "approved": 1695,
-      "commented": 2641,
+      "total_reviews": 4366,
+      "unique_prs": 2063,
+      "approved": 1711,
+      "commented": 2651,
       "changes_requested": 4
     },
     {
@@ -16771,10 +16820,10 @@
     },
     {
       "user": "tjtanaa",
-      "total_reviews": 1936,
-      "unique_prs": 907,
-      "approved": 720,
-      "commented": 1190,
+      "total_reviews": 1946,
+      "unique_prs": 913,
+      "approved": 729,
+      "commented": 1191,
       "changes_requested": 20
     },
     {
@@ -16787,133 +16836,133 @@
     },
     {
       "user": "njhill",
-      "total_reviews": 1841,
-      "unique_prs": 1193,
+      "total_reviews": 1843,
+      "unique_prs": 1194,
       "approved": 891,
-      "commented": 888,
+      "commented": 890,
       "changes_requested": 62
     },
     {
       "user": "hmellor",
-      "total_reviews": 1821,
-      "unique_prs": 862,
-      "approved": 463,
-      "commented": 1191,
+      "total_reviews": 1825,
+      "unique_prs": 863,
+      "approved": 464,
+      "commented": 1194,
       "changes_requested": 146
     },
     {
       "user": "Isotr0py",
-      "total_reviews": 1717,
-      "unique_prs": 1250,
-      "approved": 1096,
-      "commented": 605,
+      "total_reviews": 1733,
+      "unique_prs": 1263,
+      "approved": 1108,
+      "commented": 609,
       "changes_requested": 11
     },
     {
       "user": "AndreasKaratzas",
-      "total_reviews": 1669,
-      "unique_prs": 1062,
-      "approved": 656,
-      "commented": 971,
+      "total_reviews": 1678,
+      "unique_prs": 1070,
+      "approved": 664,
+      "commented": 972,
       "changes_requested": 33
     },
     {
       "user": "chaunceyjiang",
-      "total_reviews": 986,
-      "unique_prs": 563,
-      "approved": 248,
-      "commented": 738,
+      "total_reviews": 988,
+      "unique_prs": 565,
+      "approved": 249,
+      "commented": 739,
       "changes_requested": 0
     },
     {
       "user": "NickLucche",
-      "total_reviews": 891,
-      "unique_prs": 517,
-      "approved": 283,
-      "commented": 570,
-      "changes_requested": 36
+      "total_reviews": 894,
+      "unique_prs": 519,
+      "approved": 284,
+      "commented": 571,
+      "changes_requested": 37
     }
   ],
   "recent_leaderboard": [
     {
       "user": "DarkLight1337",
-      "total_reviews": 1067,
-      "unique_prs": 618,
-      "approved": 551,
-      "commented": 515,
+      "total_reviews": 1070,
+      "unique_prs": 624,
+      "approved": 555,
+      "commented": 514,
       "changes_requested": 1
     },
     {
       "user": "Isotr0py",
-      "total_reviews": 646,
-      "unique_prs": 526,
-      "approved": 485,
-      "commented": 151,
+      "total_reviews": 659,
+      "unique_prs": 536,
+      "approved": 494,
+      "commented": 155,
       "changes_requested": 6
     },
     {
       "user": "njhill",
-      "total_reviews": 609,
-      "unique_prs": 433,
-      "approved": 348,
-      "commented": 236,
+      "total_reviews": 604,
+      "unique_prs": 430,
+      "approved": 345,
+      "commented": 234,
       "changes_requested": 25
     },
     {
       "user": "AndreasKaratzas",
-      "total_reviews": 592,
-      "unique_prs": 458,
-      "approved": 353,
-      "commented": 223,
+      "total_reviews": 596,
+      "unique_prs": 463,
+      "approved": 359,
+      "commented": 221,
       "changes_requested": 11
     },
     {
       "user": "yewentao256",
-      "total_reviews": 468,
-      "unique_prs": 263,
-      "approved": 167,
-      "commented": 296,
+      "total_reviews": 463,
+      "unique_prs": 262,
+      "approved": 166,
+      "commented": 292,
       "changes_requested": 4
     },
     {
       "user": "hmellor",
-      "total_reviews": 452,
-      "unique_prs": 238,
-      "approved": 170,
-      "commented": 258,
+      "total_reviews": 450,
+      "unique_prs": 235,
+      "approved": 167,
+      "commented": 259,
       "changes_requested": 20
     },
     {
       "user": "tjtanaa",
-      "total_reviews": 333,
-      "unique_prs": 180,
-      "approved": 156,
-      "commented": 169,
+      "total_reviews": 339,
+      "unique_prs": 184,
+      "approved": 163,
+      "commented": 168,
       "changes_requested": 6
     },
     {
       "user": "mgoin",
-      "total_reviews": 323,
-      "unique_prs": 270,
-      "approved": 239,
-      "commented": 75,
+      "total_reviews": 319,
+      "unique_prs": 266,
+      "approved": 237,
+      "commented": 73,
       "changes_requested": 8
     },
     {
       "user": "chaunceyjiang",
-      "total_reviews": 181,
-      "unique_prs": 120,
-      "approved": 69,
+      "total_reviews": 182,
+      "unique_prs": 121,
+      "approved": 70,
       "commented": 112,
       "changes_requested": 0
     },
     {
       "user": "NickLucche",
-      "total_reviews": 171,
-      "unique_prs": 135,
-      "approved": 86,
+      "total_reviews": 173,
+      "unique_prs": 137,
+      "approved": 87,
       "commented": 83,
-      "changes_requested": 2
+      "changes_requested": 3
     }
   ]
 }
